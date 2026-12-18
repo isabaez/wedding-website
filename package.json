@@ -21,10 +21,5 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "sass": "^1.108.2"
-  },
-  "overrides": {
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.1"
-    }
   }
 }

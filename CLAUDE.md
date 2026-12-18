@@ -226,9 +226,6 @@ Fix each finding or list it as deferred in the PR body. Prefer these agents over
   eagerly (`loading="eager"`): a lazy one showed the empty window on a fast scroll.
 - **The Italy page broke the build once** and was removed (commit c9eaa33) before it came back in #22: run
   `npm run build`, not only `npm run dev`, before a PR.
-- **`package.json` `overrides` forces `minimatch` ^11.0.1 under `@typescript-eslint/typescript-estree`** (lint only):
-  typescript-eslint pins `^10.2.2`, which has GHSA-g3hv-75wg-m249. It only calls `minimatch()`, which 11 keeps. Remove
-  the override once typescript-eslint allows minimatch 11.
 - **Dependency updates wait 7 days** (Dependabot `cooldown`); install by hand with `npm install --before=<7 days ago>` to
   match. ESLint stays on 9 until the plugins eslint-config-next bundles (`eslint-plugin-react`, `-jsx-a11y`, `-import`)
   allow 10.
